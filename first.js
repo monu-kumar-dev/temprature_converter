@@ -52,3 +52,10 @@ convertBtn.addEventListener("click", () => {
     }
   }
 });
+
+resetBtn.addEventListener("click", () => {
+  temp.value = "";
+  from.value = "Celsius";
+  to.value = "Fahrenheit";
+  result.innerText = "Result will appear here";
+});
