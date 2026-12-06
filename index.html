@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temprature Converter</title>
+</head>
+
+<body>
+    <div class="main">
+        <div class="head">
+            <h1>Temperature Converter</h1>
+            <p>Convert temperatures instantly</p>
+        </div>
+
+        <div class="input-section">
+            <label for="temp">Enter Temperature</label>
+            <input type="number" name="temp" id="temp" placeholder="Enter Temperature" step="any">
+        </div>
+
+        <div class="convert-temp">
+            <div class="from-section">
+                <label for="from">From</label>
+
+                <select name="from" id="from">
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin</option>
+                </select>
+            </div>
+
+            <div class="to-section">
+                <label for="to">To</label>
+
+                <select name="to" id="to">
+                    <option value="Fahrenheit">Fahrenheit (°F)</option>
+                    <option value="Celsius">Celsius (°C)</option>
+                    <option value="kelvin">Kelvin (k)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result">
+            <p>Convert result</p>
+            <p id="result">Result will appear here</p>
+        </div>
+
+        <div class="buttons">
+            <button type="button" id="convert-btn">Convert</button>
+            <button type="button" id="reset-btn">Reset</button>
+        </div>
+    </div>
+
+    <script src="./first.js"></script>
+</body>
+
+</html>
